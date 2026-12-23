@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Litika Gopinathan, AI engineer</title>
+<meta name="description" content="Litika Gopinathan is an AI engineer who works on AI agents, workplace chatbots and the admin service behind them.">
+<meta property="og:title" content="Litika Gopinathan, AI engineer">
+<meta property="og:description" content="AI agents, and the systems that connect them to people and data.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://litika-gopinathan.github.io/">
+<meta property="og:url" content="https://litika-gopinathan.github.io/">
+<meta property="og:image" content="https://litika-gopinathan.github.io/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Litika Gopinathan, AI engineer. I build AI agents that people use at work.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07161b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e252c'/%3E%3Cpath d='M5 21l11-5 11 5-11 5z' fill='%23456a73'/%3E%3Cpath d='M5 12l11-5 11 5-11 5z' fill='%23ff9b7d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500;600&family=Funnel+Sans:wght@400;500;600&display=swap">
+<script>try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.mode="light"}catch{}</script>
+<style>
+/* Colour: a deep marine surface lit by one coral light. */
+:root{
+color-scheme:dark;
+--bg:#07161b;--bg-top:#0c252c;--tile:#0d242b;--tile-top:#143139;--stage:#091b21;
+--win:#17353e;--win-2:#1f444e;--edge:#ffffff1f;--line:#bfe3e724;
+--ink:#ecf4f4;--soft:#a9c0c4;--mute:#8fa9ae;
+--accent:#ff9b7d;--on-accent:#2b0e05;--tint:#ff9b7d24;--tint-line:#ff9b7d70;
+--second:#7fa9b2;--plane-a:#2a535ee6;--plane-b:#12303ae6;--rim:#04100f;
+--shadow:0 1px 0 var(--edge) inset,0 24px 50px -18px #000a,0 6px 14px -6px #0007;
+--floor:#24606b99;
+--display:"Funnel Display",system-ui,sans-serif;
+}
+:root[data-mode=light]{
+color-scheme:light;
+--bg:#e6eeee;--bg-top:#f6fafa;--tile:#f7fafa;--tile-top:#ffffff;--stage:#dbe7e8;
+--win:#ffffff;--win-2:#edf4f4;--edge:#ffffff;--line:#0a2a332b;
+--ink:#0a2129;--soft:#415a62;--mute:#50686f;
+--accent:#b13d1b;--on-accent:#ffffff;--tint:#b13d1b14;--tint-line:#b13d1b66;
+--second:#5b8089;--plane-a:#fffffff0;--plane-b:#cfdfe1f0;--rim:#9db8bc;
+--shadow:0 1px 0 var(--edge) inset,0 22px 40px -20px #0a2a3359,0 3px 10px -4px #0a2a3326;
+--floor:#9fc3c980;
+}
+*,::before,::after{box-sizing:border-box}
+*{min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;background:linear-gradient(var(--bg-top),var(--bg) 860px) var(--bg);color:var(--ink);font:400 17px/1.6 "Funnel Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+svg{display:block}
+.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,h3{font-family:var(--display);font-weight:500;text-wrap:balance}
+h1{font-size:clamp(42px,5.4vw,78px);line-height:1;letter-spacing:-.035em}
+h2{font-size:clamp(30px,3.2vw,42px);line-height:1.08;letter-spacing:-.03em}
+h3{font-size:clamp(26px,2.5vw,34px);line-height:1.1;letter-spacing:-.02em}
+h4{font-size:17px;font-weight:600;line-height:1.4}
+.skip{position:absolute;left:-999px;top:8px;z-index:9;background:var(--accent);color:var(--on-accent);padding:12px 18px;border-radius:10px}
+.skip:focus{left:8px}
+
+/* Header */
+.bar{position:sticky;top:0;z-index:5;background:var(--bg-top);background:color-mix(in srgb,var(--bg-top) 88%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:8px;min-height:68px}
+.me{font:600 24px/1 var(--display);letter-spacing:-.02em;white-space:nowrap;text-decoration:none;display:flex;align-items:center;min-height:44px;margin-right:auto}
+.bar nav{display:flex;gap:2px;margin-right:14px}
+.bar nav a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:22px;text-decoration:none;font-size:16px;color:var(--soft);transition:color .15s,background .15s}
+.bar nav a:hover{color:var(--ink);background:var(--tint)}
+#theme{position:relative;display:flex;align-items:center;justify-content:space-between;width:72px;height:38px;padding:0 10px;border:1px solid var(--line);border-radius:19px;background:var(--stage);color:var(--mute);cursor:pointer;flex:none}
+#theme::before{content:"";position:absolute;inset:-4px}
+#theme::after{content:"";position:absolute;top:3px;left:3px;width:30px;height:30px;border-radius:50%;background:var(--accent);transform:translateX(34px);transition:transform .22s ease-out}
+[data-mode=light] #theme::after{transform:none}
+#theme .i{position:relative;z-index:1;width:16px;height:16px}
+#theme .moon,[data-mode=light] #theme .sun{color:var(--on-accent)}
+[data-mode=light] #theme .moon{color:var(--mute)}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:40px 48px;align-items:center;padding-block:48px 40px}
+.hero .lede{font-size:20px;line-height:1.55;color:var(--soft);max-width:47ch;margin-top:26px}
+.lede,.what,.head p,footer p{text-wrap:pretty}
+.lede b{color:var(--ink);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:0 22px;border-radius:25px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--tile-top);transition:border-color .15s,filter .15s}
+.btn:hover{border-color:var(--accent)}
+.btn.main{background:var(--accent);color:var(--on-accent);border-color:transparent}
+.btn.main:hover{filter:brightness(1.08)}
+.proof{margin-top:22px;color:var(--soft)}
+.proof a{display:inline-flex;align-items:center;gap:9px;min-height:44px}
+.live{display:inline-block;margin-left:10px;padding:1px 10px;border-radius:12px;background:var(--tint);color:var(--accent);font-size:14px;font-weight:600;vertical-align:1px}
+.proof .i{color:var(--accent)}
+.stack{display:grid;grid-template-columns:minmax(0,1fr) 190px}
+.stack svg{width:100%;height:auto;overflow:visible}
+.stack text{font:500 17px "Funnel Sans",system-ui,sans-serif;fill:var(--ink)}
+.stack ol{display:grid;grid-template-rows:repeat(3,1fr);align-items:center;padding-left:16px}
+.stack p{font:500 20px/1.2 var(--display)}
+.stack li a{display:flex;align-items:center;min-height:44px;font-size:16px;line-height:1.25;color:var(--soft);text-decoration-color:var(--line)}
+.stack li a+a{margin-top:-6px}
+.stack li a:hover{color:var(--accent)}
+
+.layer{transition:translate .3s ease-out}
+.stack:has(li:nth-child(1):is(:hover,:focus-within)) .l1,.stack:has(li:nth-child(2):is(:hover,:focus-within)) .l2,.stack:has(li:nth-child(3):is(:hover,:focus-within)) .l3{translate:0 -9px}
+.btn{transition:border-color .15s,filter .15s,translate .2s}
+.btn:hover{translate:0 -2px}
+.list .i{transition:translate .2s}
+.list a:hover .i{translate:3px -3px}
+
+/* Work */
+section{padding-block:88px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:32px}
+.head p{color:var(--soft);max-width:52ch}
+.work{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px}
+.work>.wide{grid-column:1/-1}
+.col{display:grid;grid-row:span 2;gap:20px;grid-template-rows:auto auto;grid-template-rows:subgrid}
+.work:has(.col details[open]) .col{grid-template-rows:auto auto;align-content:start;gap:20px}
+.tile{display:flex;flex-direction:column;border-radius:26px;background:linear-gradient(var(--tile-top),var(--tile) 340px);box-shadow:0 1px 0 var(--edge) inset,0 0 0 1px var(--line);overflow:clip;container-type:inline-size}
+.about{padding:32px 32px 26px}
+.head .join{margin-top:14px;max-width:60ch;color:var(--ink)}
+.part{margin-top:14px;max-width:62ch}
+.part b{color:var(--accent);font-weight:600}
+.win-line{display:flex;align-items:center;gap:10px;width:fit-content;margin-top:18px;padding:10px 14px;border-radius:12px;background:var(--tint);box-shadow:0 0 0 1px var(--tint-line);font-weight:500;line-height:1.4}
+.win-line .i,.win-line b{color:var(--accent)}
+.win-line b{white-space:nowrap}
+.tech{margin-top:12px;font-size:15px;color:var(--mute)}
+.kind{color:var(--mute);margin-top:6px}
+.what{margin-top:16px;color:var(--soft);max-width:62ch}
+.stage{flex:1;display:flex;flex-direction:column;justify-content:center;padding:32px 32px 14px;background:linear-gradient(to top,var(--floor),transparent 60%) var(--stage);border-block:1px solid var(--line)}
+.stage figcaption{margin-top:16px;font-size:14px;color:var(--soft);text-align:right}
+.wide .top{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr)}
+.wide .about{padding:32px;align-self:center}
+.wide .stage{border-block:0;border-left:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+details{border-top:0}
+summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:0 32px;cursor:pointer;font-weight:600;list-style:none;transition:color .15s}
+summary{position:relative}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--accent)}
+summary:focus-visible{outline-offset:-6px;border-radius:26px}
+summary .i{color:var(--accent);width:34px;height:34px;padding:8px;border-radius:50%;background:var(--tint);transition:transform .2s}
+details[open] summary .i{transform:rotate(45deg)}
+.more{padding:10px 32px 36px;display:grid;gap:30px}
+.more h4{margin-bottom:10px}
+.more p,.more li,.more dd{color:var(--soft)}
+.flow li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--line)}
+.flow b{font-weight:600;color:var(--ink)}
+.did li{position:relative;padding-left:20px;margin-bottom:10px;max-width:64ch}
+.did li::before{content:"";position:absolute;left:0;top:.72em;width:9px;height:2px;background:var(--accent)}
+@container(min-width:860px){
+.more{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px 64px;padding-bottom:44px}
+.more .how{grid-column:1/-1}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
+.flow li{display:block;padding-top:14px}
+.flow b{display:block}
+}
+
+/* Mock interface parts */
+.m{font-size:14.5px;line-height:1.45;cursor:default;user-select:none}
+.win{background:var(--win);border-radius:16px;box-shadow:var(--shadow);overflow:clip}
+.pad{padding:18px}
+.t{display:flex;align-items:center;gap:9px;padding:12px 18px;border-bottom:1px solid var(--line);font-weight:600}
+.t .r{margin-left:auto;font-weight:400;color:var(--soft)}
+.t .i,.acc{color:var(--accent)}
+.s{color:var(--soft)}
+.bub{background:var(--accent);color:var(--on-accent);padding:10px 15px;border-radius:16px 16px 4px 16px;width:fit-content;max-width:92%;margin-left:auto;font-weight:500}
+.card{background:var(--win-2);border-radius:12px;padding:15px;box-shadow:0 0 0 1px var(--line)}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.kv{display:grid;grid-template-columns:62px minmax(0,1fr);gap:9px 10px;align-items:center;margin-block:12px 15px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:8px;background:var(--win);box-shadow:0 0 0 1px var(--line)}
+.b{display:inline-flex;align-items:center;min-height:32px;padding:0 14px;border-radius:9px;font-weight:600;box-shadow:0 0 0 1px var(--line)}
+.b.on{background:var(--tint);color:var(--accent);box-shadow:0 0 0 1px var(--tint-line)}
+.m .i{width:16px;height:16px}
+.chart{width:100%;height:auto;overflow:visible}
+.chart text{font:400 13px "Funnel Sans",system-ui,sans-serif;fill:var(--soft)}
+.duo .chart text{font-size:16px}
+.chart .g{stroke:var(--line)}
+.chart .a,.chart .bb{fill:none;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;stroke:var(--accent)}
+.chart .bb{stroke:var(--second)}
+.duo{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr)}
+.duo>*+*{border-left:1px solid var(--line)}
+.say{font-size:16px;font-weight:500;margin-bottom:12px}
+
+.cite{display:inline-grid;place-items:center;min-width:19px;height:19px;border-radius:6px;background:var(--tint);box-shadow:0 0 0 1px var(--tint-line);color:var(--accent);font-size:12px;font-weight:600;margin-inline:2px;vertical-align:1px}
+.res{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.res>*+*{border-left:1px solid var(--line);background:var(--win-2)}
+.res h5,.h5{margin:0 0 8px;font-size:14.5px;font-weight:600}
+.src li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;padding:9px 0;border-top:1px solid var(--line)}
+.src .s{display:block}
+
+.plan{display:flex;flex-wrap:wrap;gap:6px 18px;padding:11px 18px;border-bottom:1px solid var(--line);color:var(--soft)}
+.plan b{color:var(--ink);font-weight:600}
+.plan span::before{content:"";display:inline-block;width:9px;height:5px;margin-right:8px;border:solid var(--accent);border-width:0 0 2px 2px;transform:translateY(-3px) rotate(-45deg)}
+.route{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center}
+.route svg{width:100%;height:auto;overflow:visible}
+.route text{font:500 14.5px "Funnel Sans",system-ui,sans-serif;fill:var(--ink)}
+.route .sub{font-weight:400;font-size:13px;fill:var(--soft)}
+
+.chan{display:flex;flex-direction:column;align-items:stretch}
+.chan .win{border-radius:14px}
+.mail{width:88%}
+.gc{width:80%;margin:-20px 0 0 auto;position:relative}
+.sms{width:66%;margin:-26px 0 0;position:relative}
+.bars{display:flex;align-items:flex-end;gap:5px;height:54px;margin-block:10px 4px}
+.bars i{flex:1;border-radius:3px 3px 0 0;background:var(--second);opacity:.85}
+.bars i:last-child{background:var(--accent);opacity:1}
+.chs{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:20px;color:var(--soft)}
+.chs b{color:var(--ink);font-weight:600}
+
+.adm{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,58px)}
+.adm>*{padding:11px 0;border-top:1px solid var(--line);min-height:48px;display:flex;align-items:center}
+.adm>:nth-child(-n+4){border:0;min-height:0;padding-top:0;color:var(--soft)}
+.adm>:not(:nth-child(4n+1)){justify-content:center}
+.sw{width:34px;height:20px;border-radius:10px;background:var(--stage);box-shadow:0 0 0 1px var(--mute) inset;position:relative}
+.sw::after{content:"";position:absolute;left:4px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--mute)}
+.sw.on{background:var(--accent);box-shadow:none}
+.sw.on::after{left:auto;right:4px;background:var(--on-accent)}
+.maps{display:grid;grid-template-columns:auto 18px minmax(0,1fr);gap:9px 10px;align-items:center;justify-items:start;border-top:1px solid var(--line);padding-top:16px;margin-top:4px}
+
+/* Earlier work */
+.list a{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr) 24px;gap:8px 40px;align-items:center;padding:26px 0;border-top:1px solid var(--line);text-decoration:none}
+.list li:last-child a{border-bottom:1px solid var(--line)}
+.list strong{font:500 24px/1.2 var(--display);letter-spacing:-.015em;transition:color .15s}
+.list a:hover strong{color:var(--accent)}
+.list span{color:var(--soft);max-width:66ch}
+.list .i{width:22px;height:22px;color:var(--accent)}
+
+/* Certifications */
+.certs{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px}
+.cert{border-radius:26px;padding:28px 32px;background:linear-gradient(var(--tile-top),var(--tile));box-shadow:0 1px 0 var(--edge) inset,0 0 0 1px var(--line)}
+.cert li{position:relative;display:grid;grid-template-columns:24px minmax(0,1fr) 20px;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:17px;font-weight:500;line-height:1.35}
+.cert li a{text-decoration:none;transition:color .15s}
+.cert li a::after{content:"";position:absolute;inset:0}
+.cert li a:hover{color:var(--accent)}
+.cert .go{width:18px;height:18px;transition:translate .2s}
+.cert a:hover+.go{translate:3px -3px}
+.cert h3{margin-bottom:16px}
+.cert .i{width:22px;height:22px;color:var(--accent)}
+.cert li span{display:block;font-size:16px;font-weight:400;color:var(--soft)}
+
+footer{padding-block:96px 88px;background:linear-gradient(to top,var(--floor),transparent 75%);border-top:1px solid var(--line)}
+footer p b{color:var(--ink);font-weight:600;white-space:nowrap}
+footer h2{font-size:clamp(34px,4.2vw,58px)}
+footer p{font-size:19px;color:var(--soft);max-width:54ch;margin-top:20px}
+
+@media(max-width:1080px){
+.hero{grid-template-columns:minmax(0,1fr);padding-top:44px}
+.stack{max-width:680px}
+.wide .top{grid-template-columns:minmax(0,1fr)}
+.wide .about{padding:32px 32px 26px}
+.wide .stage{border-left:0;border-top:1px solid var(--line)}
+}
+@media(max-width:940px){
+.work,.certs,.head{grid-template-columns:minmax(0,1fr)}
+.col{grid-row:auto;grid-template-rows:auto;gap:20px}
+}
+@media(max-width:760px){
+html{scroll-padding:16px 0 84px}
+body{padding-bottom:68px}
+.wrap{width:calc(100% - 32px)}
+.bar{position:static;-webkit-backdrop-filter:none;backdrop-filter:none;background:none;border:0}
+.bar nav{position:fixed;z-index:6;inset:auto 0 0;margin:0;justify-content:space-around;gap:0;background:var(--tile-top);border-top:1px solid var(--line);padding:4px 6px calc(4px + env(safe-area-inset-bottom))}
+.bar nav a{flex:1;flex-direction:column;justify-content:center;gap:3px;min-height:56px;padding:0 2px;font-size:14px;line-height:1.1}
+.bar nav .i{width:20px;height:20px}
+.hero{padding-block:20px 24px}
+.stack{grid-template-columns:minmax(0,1fr)}
+.tick{display:none}
+.btns{gap:8px}.btn{padding:0 15px;font-size:16px}
+.chart text{font-size:15px}.duo .chart text{font-size:18px}
+.stack svg{max-width:240px;margin-inline:auto}
+.hero{gap:20px}
+.stack ol{grid-template-rows:none;padding:0;margin-top:18px}
+.stack li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding:4px 0}
+.stack p{padding-top:10px}
+.stack li a+a{margin-top:0}
+section{padding-block:56px}
+.about,.wide .about{padding:26px 22px 22px}
+.stage{padding:22px 14px 12px}
+summary{padding-inline:22px}
+.more{padding:8px 22px 30px}
+.duo,.res,.route{grid-template-columns:minmax(0,1fr)}
+.duo>*+*,.res>*+*{border-left:0;border-top:1px solid var(--line)}
+.flow li{grid-template-columns:92px minmax(0,1fr)}
+.list a{grid-template-columns:minmax(0,1fr) 24px}
+.list span{grid-column:1/-1;grid-row:2}
+.cert{padding:26px 22px}
+.pad{padding:15px}.t,.plan{padding-inline:15px}
+.mail,.gc{width:94%}.sms{width:80%}
+.adm{grid-template-columns:minmax(0,1fr) repeat(3,48px)}
+footer{padding-block:64px}
+}
+/* Tablets: keep the name on one line beside the menu */
+@media(min-width:721px) and (max-width:900px){.me{font-size:20px}}
+/* Desktop: the introduction fills the first screen */
+@media(min-width:1081px) and (max-height:1000px){.hero{min-height:calc(100vh - 69px)}}
+/* Laptops with a short window: fit the whole first screen */
+@media(min-width:1081px) and (max-height:780px){
+html{scroll-padding-top:76px}
+.bar .wrap{min-height:60px}
+.hero{padding-block:28px;min-height:calc(100vh - 61px)}
+h1{font-size:clamp(42px,4.2vw,56px);line-height:1.04}
+.hero .lede{font-size:18px;line-height:1.5;margin-top:18px;max-width:54ch}
+.btns{margin-top:22px}
+.proof{margin-top:12px}
+.proof a{min-height:36px}
+.stack{grid-template-columns:min(428px,(100vh - 200px)*.889) 190px;justify-content:end}
+section{padding-block:60px}
+}
+/* Refinements from the final review */
+.more h4{font:500 20px/1.3 var(--display)}
+.card .b.on,.src .cite{background:transparent}
+.stack li a{text-decoration-color:var(--mute)}
+[data-mode=light] .chan .win{box-shadow:var(--shadow),0 0 0 1px var(--line)}
+.win-line span{text-wrap:balance}.part{text-wrap:pretty}
+@media(min-width:941px){.head,.certs{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.head{column-gap:20px}}
+@media(max-width:1080px){.stack{margin-top:32px}}
+@media(min-width:761px) and (max-width:1080px){h1{font-size:clamp(50px,6.8vw,64px)}}
+@media(max-width:940px){.work{display:flex;flex-direction:column}.col{display:contents}#orchestrator{order:1}}
+@media(max-width:760px){.res .chart{max-width:330px}.duo .chart{max-width:360px}.route svg{max-width:340px;margin-inline:auto}}
+@media print{:root,[data-mode=light]{color-scheme:light;--bg:#fff;--bg-top:#fff;--tile:#fff;--tile-top:#fff;--stage:#fff;--win:#fff;--win-2:#fff;--ink:#0a2129;--soft:#415a62;--mute:#50686f;--accent:#b13d1b;--on-accent:#0a2129;--line:#0a2a332b;--second:#5b8089;--plane-a:#fff;--plane-b:#cfdfe1;--rim:#9db8bc;--floor:transparent}.bar nav,#theme{display:none}.bar{position:static}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::before,::after{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+<header class="bar"><div class="wrap">
+<a class="me" href="#top">Litika Gopinathan</a>
+<nav aria-label="Main">
+<a href="#work"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3M3 12h18"/></svg>Work</a>
+<a href="#certs"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg>Certifications</a>
+<a href="#earlier"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v5h5M4.5 10a8 8 0 1 1-.5 4M12 8v5l3 2"/></svg>Earlier</a>
+<a href="#contact"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H10l-6 5z"/></svg>Contact</a>
+</nav>
+<button id="theme" type="button" role="switch" aria-checked="true" aria-label="Dark mode"><svg class="i sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.400M17.6 17.6 19 19M5 19l1.4-1.400M17.6 6.4 19 5"/></svg><svg class="i moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.500z"/></svg></button>
+</div></header>
+
+<main>
+<div class="wrap hero" id="top">
+<div>
+<h1>I build AI agents that people use at work</h1>
+<p class="lede">I'm <b>Litika Gopinathan</b>, an AI engineer. I turn AI models into tools people can rely on: connected to the right data, careful about access and quick to reply. Getting an answer from company data shouldn't take a dashboard, a training session and a free afternoon, so I build agents that let people just ask.</p>
+<div class="btns"><a class="btn main" href="#work">See my work</a><a class="btn" href="https://github.com/Litika-Gopinathan" target="_blank" rel="noopener">GitHub<span class="vh"> (opens in a new tab)</span></a><a class="btn" href="https://www.linkedin.com/in/litikagopinathan" target="_blank" rel="noopener">LinkedIn<span class="vh"> (opens in a new tab)</span></a></div>
+<p class="proof"><a href="#work"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>Four of five projects are live</a><br><a href="#certs"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg>Seven Anthropic and Microsoft certifications</a></p>
+</div>
+<div class="stack">
+<svg viewBox="0 0 480 540" role="img" aria-label="Three stacked layers: chat, agent, and access and data, with one beam of light passing through all of them.">
+<defs>
+<linearGradient id="pl" x1="0" y1="0" x2="1" y2="1"><stop stop-color="var(--plane-a)"/><stop offset="1" stop-color="var(--plane-b)"/></linearGradient>
+<linearGradient id="bw"><stop stop-color="var(--accent)" stop-opacity="0"/><stop offset=".5" stop-color="var(--accent)" stop-opacity=".34"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient>
+<radialGradient id="pool"><stop stop-color="var(--accent)" stop-opacity=".75"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></radialGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="fm" maskUnits="userSpaceOnUse" x="180" y="-40" width="120" height="140"><rect x="180" y="-40" width="120" height="140" fill="url(#fade)"/></mask>
+<pattern id="cells" width="27" height="22" patternUnits="userSpaceOnUse"><rect x="2" y="2" width="23" height="18" rx="3" fill="var(--second)" opacity=".34"/></pattern>
+</defs>
+<path class="tick" d="M462 90h18M462 270h18M462 450h18" stroke="var(--mute)"/>
+<!-- data -->
+<g class="layer l3" transform="matrix(.87 .34 -.87 .34 240 450)"><rect x="-140" y="-106" width="290" height="222" rx="20" fill="var(--rim)"/><rect x="-150" y="-116" width="290" height="222" rx="20" fill="url(#pl)" stroke="var(--edge)"/><rect x="-135" y="-99" width="270" height="198" fill="url(#cells)"/>
+<g fill="var(--accent)"><rect x="-52" y="-75" width="23" height="18" rx="3" opacity=".55"/><rect x="-25" y="-9" width="23" height="18" rx="3"/><rect x="2" y="-9" width="23" height="18" rx="3"/><rect x="29" y="-9" width="23" height="18" rx="3" opacity=".7"/><rect x="2" y="13" width="23" height="18" rx="3" opacity=".6"/><rect x="83" y="35" width="23" height="18" rx="3" opacity=".55"/><rect x="-106" y="57" width="23" height="18" rx="3" opacity=".45"/></g><circle r="62" fill="url(#pool)" opacity=".7"/></g>
+<rect x="222" y="270" width="36" height="180" fill="url(#bw)"/><path d="M240 270V450" stroke="var(--accent)" stroke-width="2"/>
+<!-- agent -->
+<g class="layer l2" transform="matrix(.87 .34 -.87 .34 240 270)"><rect x="-140" y="-106" width="290" height="222" rx="20" fill="var(--rim)"/><rect x="-150" y="-116" width="290" height="222" rx="20" fill="url(#pl)" stroke="var(--edge)"/><circle r="66" fill="url(#pool)"/>
+<path d="M-100 0H100M0 0V-68H92M0 0V62H-92" fill="none" stroke="var(--second)" stroke-width="2"/>
+<g fill="var(--win-2)" stroke="var(--line)"><rect x="-136" y="-17" width="76" height="34" rx="9"/><rect x="62" y="-17" width="66" height="34" rx="9"/><rect x="48" y="-86" width="80" height="34" rx="9"/><rect x="-136" y="45" width="84" height="34" rx="9"/></g>
+<rect x="-42" y="-19" width="84" height="38" rx="10" fill="var(--accent)"/>
+<g text-anchor="middle"><text x="-98" y="5">Scope</text><text y="5" style="fill:var(--on-accent);font-weight:600">Confirm</text><text x="95" y="5">Run</text><text x="88" y="-64">Tools</text><text x="-94" y="67">Memory</text></g></g>
+<rect x="222" y="90" width="36" height="162" fill="url(#bw)"/><path d="M240 90V264" stroke="var(--accent)" stroke-width="2"/>
+<!-- chat -->
+<g class="layer l1" transform="matrix(.87 .34 -.87 .34 240 90)"><rect x="-140" y="-106" width="290" height="222" rx="20" fill="var(--rim)"/><rect x="-150" y="-116" width="290" height="222" rx="20" fill="url(#pl)" stroke="var(--edge)"/>
+<rect x="-132" y="-96" width="120" height="30" rx="10" fill="var(--win-2)"/><rect x="-118" y="-85" width="84" height="8" rx="4" fill="var(--second)" opacity=".7"/>
+<circle r="80" fill="url(#pool)"/><rect x="-116" y="-23" width="240" height="46" rx="14" fill="var(--accent)"/><text x="4" y="6" text-anchor="middle" style="fill:var(--on-accent);font-weight:600;font-size:20px">How is Brand A doing?</text>
+<rect x="-132" y="48" width="170" height="36" rx="10" fill="var(--win-2)"/><rect x="-118" y="62" width="126" height="8" rx="4" fill="var(--second)" opacity=".7"/></g>
+<g mask="url(#fm)"><rect x="222" y="-40" width="36" height="130" fill="url(#bw)"/><path d="M240 -40V84" stroke="var(--accent)" stroke-width="2"/></g>
+</svg>
+<ol>
+<li><p>The chat</p><div><a href="#bot">Multi-channel bot</a><a href="#orchestrator">Copilot orchestrator</a></div></li>
+<li><p>The agent</p><div><a href="#agent">Retail analytics agent</a><a href="#research">Research agent</a></div></li>
+<li><p>Access and data</p><div><a href="#config">Config service</a></div></li>
+</ol>
+</div>
+</div>
+
+<section id="work" style="padding-top:24px"><div class="wrap">
+<div class="head"><div><h2>Five projects that work together</h2>
+<p class="join">The research agent and the Copilot orchestrator both call the analytics agent. The config service controls access to it and to the bot.</p></div>
+<p>These are private team codebases, so they are described here without source code or client details. The interfaces are illustrations with made-up data.</p></div>
+
+<div class="work">
+<article class="tile wide" id="agent">
+<div class="top">
+<div class="about"><h3>Retail analytics agent</h3><p class="kind">Question answering over sales data <span class="live">Live</span></p>
+<p class="what">Ask a question about retail sales in plain English and get back a written answer, charts and a report. The agent answers people in its own chat app, and other AI agents can call it as a tool.</p>
+<p class="win-line"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg><span>First words appear <b>about 10 seconds</b> sooner</span></p>
+<p class="part"><b>My part:</b> One of the main developers since the first version, working on most of its features: sign-in and permissions, live settings, and the streaming that made it faster.</p>
+<p class="tech">Python, LangGraph, FastMCP, PostgreSQL, Redis</p></div>
+<figure class="stage"><div class="win m duo" role="img" aria-label="Mock chat. A user asks how Brand A sold against Brand B. The agent shows what it understood and asks for confirmation, then answers with a line chart.">
+<div class="pad"><div class="bub">How did Brand A sell against Brand B in Region 1 last quarter?</div>
+<div class="card" style="margin-top:18px"><b>Is this what you meant?</b>
+<div class="kv"><span class="s">Brands</span><span class="row"><span class="chip">Brand A</span><span class="chip">Brand B</span></span><span class="s">Market</span><span class="row"><span class="chip">Region 1</span></span><span class="s">Dates</span><span class="row"><span class="chip">Last quarter</span></span></div>
+<span class="row"><span class="b on">Confirm</span><span class="b">Change</span></span></div></div>
+<div class="pad"><p class="say">Brand A ended the quarter 26% above its first week. Brand B rose 7%.</p>
+<svg class="chart" viewBox="0 0 420 200"><path class="g" d="M34 130H360M34 90H360M34 50H360"/><text x="0" y="135">100</text><text x="0" y="95">110</text><text x="0" y="55">120</text>
+<path class="bb" d="M34 130 63 134 92 126 121 130 150 122 179 114 208 118 237 110 266 114 295 106 324 110 353 102"/><path class="a" d="M34 130 63 118 92 122 121 102 150 90 179 94 208 74 237 58 266 62 295 46 324 34 353 26"/>
+<circle cx="353" cy="26" r="4.5" fill="var(--accent)"/><circle cx="353" cy="102" r="4.5" fill="var(--second)"/><text x="364" y="31" style="fill:var(--ink)">Brand A</text><text x="364" y="107">Brand B</text>
+<text x="34" y="164">Week 1</text><text x="353" y="164" text-anchor="end">Week 12</text><text x="34" y="190">Sales, week 1 = 100</text></svg>
+<span class="row" style="margin-top:12px"><span class="b">Open report</span><span class="b">Ask a follow-up</span></span></div>
+</div><figcaption>Illustrative data</figcaption></figure>
+</div>
+<details><summary>What I did and how it works<span class="vh">: Retail analytics agent</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="more">
+<div><h4>What I did</h4><ul class="did"><li>Built the first version with the team, including the MCP server set-up, Redis and database layers, and streaming tool results.</li><li>Worked on sign-in and permissions, including OAuth tokens, scopes and machine-to-machine access, so each client reaches only the tools it is allowed to.</li><li>Added live settings backed by a Redis cache, so changes to the agent's configuration apply without restarting it.</li><li>Made the first words of an answer appear about 10 seconds sooner, by streaming answers as they are written and removing a slow step.</li><li>Moved usage logging into the background, so it doesn't slow down answers.</li></ul></div>
+<div><h4>The hard part</h4><p>One service speaks three protocols: MCP for tools, A2A for other agents and AG-UI for chat interfaces. A conversation can also pause for a person and resume later, so its state lives in Postgres and Redis, not in the service's own memory.</p><h4 style="margin-top:26px">Built with</h4><p>Python, FastAPI, LangGraph, FastMCP, A2A, AG-UI, PostgreSQL, Redis, OAuth 2 with PKCE, Next.js, Docker</p></div>
+<div class="how"><h4>How it works</h4><ol class="flow"><li><b>Ask</b>From the chat app or another agent</li><li><b>Check scope</b>A small, fast model call turns away off-topic questions</li><li><b>Confirm</b>The user can correct the brands, dates or markets it understood</li><li><b>Run</b>Tools fetch the report from the analytics platform</li><li><b>Answer</b>Text and charts stream back</li></ol></div>
+</div></details>
+</article>
+
+<div class="col">
+<article class="tile" id="research">
+<div class="about"><h3>Research agent</h3><p class="kind">Cited answers from documents and live data <span class="live">Live</span></p>
+<p class="what">This agent answers business questions and cites its sources: a company's own documents, live retail data, connected tools and the web.</p>
+<p class="part"><b>My part:</b> Added specific features to a team project: the connection to the analytics agent, a second model call that checks the figures in finished answers, and better handling of follow-up questions and retries.</p>
+<p class="tech">Python, FastAPI, LangGraph checkpoints, MCP connectors</p></div>
+<figure class="stage"><div class="win m" role="img" aria-label="Mock research answer with numbered citations, a list of three sources, a note that the figures were checked, and options to export.">
+<div class="t">Why did Brand A grow in Region 1?</div>
+<div class="plan"><b>Plan</b><span>Documents</span><span>Live sales</span><span>Web</span><span>Check figures</span></div>
+<div class="res"><div class="pad"><p style="font-size:16px;line-height:1.6">Growth came mostly from wider distribution, after Brand A entered a second store <span style="white-space:nowrap">group.<span class="cite">1</span></span> Sales in those stores rose through the <span style="white-space:nowrap">quarter,<span class="cite">2</span></span> while the category stayed <span style="white-space:nowrap">level.<span class="cite">3</span></span></p>
+<svg class="chart" style="margin-top:18px" viewBox="0 0 330 132"><text x="0" y="14">Brand A sales by store group, index</text>
+<text x="0" y="46">Group 1, before</text><rect x="118" y="33" width="150" height="16" rx="3" fill="var(--second)"/><text x="276" y="46">100</text>
+<text x="0" y="78">Group 1, after</text><rect x="118" y="65" width="156" height="16" rx="3" fill="var(--second)"/><text x="282" y="78">104</text>
+<text x="0" y="110">Group 2, new</text><rect x="118" y="97" width="93" height="16" rx="3" fill="var(--accent)"/><text x="219" y="110" style="fill:var(--ink)">62</text></svg>
+<p class="row s" style="margin-top:14px"><svg class="i acc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>Figures checked against the sources</p>
+<p class="row" style="margin-top:16px"><span class="b">PDF</span><span class="b">Slide deck</span></p></div>
+<div class="pad"><p class="h5">Sources</p><ul class="src"><li><span class="cite">1</span><span>Region 1 trading review<span class="s">Company document</span></span></li><li><span class="cite">2</span><span>Weekly sales, Brand A<span class="s">Analytics agent</span></span></li><li><span class="cite">3</span><span>Category overview<span class="s">Web page</span></span></li></ul></div></div>
+</div><figcaption>Illustrative data</figcaption></figure>
+<details><summary>What I did and how it works<span class="vh">: Research agent</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="more">
+<div><h4>What I did</h4><ul class="did"><li>Connected the research agent to the analytics agent, including the step where users confirm what the agent understood.</li><li>Added a check on finished answers: a second model call compares the figures with the evidence and flags any it can't support.</li><li>Improved how the agent handles follow-up questions, retries, model errors and resumed sessions.</li><li>Refined the effort levels that set how deeply the agent researches a question.</li><li>Added in-app notifications for when the agent needs a person.</li></ul></div>
+<div><h4>The hard part</h4><p>Long research runs can overflow a model's context, fail halfway or cost too much. The service summarises long chats, saves checkpoints and enforces a budget for each effort level.</p><h4 style="margin-top:26px">Built with</h4><p>Python, FastAPI, Claude and OpenAI models, LangGraph checkpoints, AG-UI, MCP connectors, A2A, PostgreSQL, Redis</p></div>
+<div class="how"><h4>How it works</h4><ol class="flow"><li><b>Plan</b>Answer at once, or draft a plan to approve</li><li><b>Search</b>Documents come first</li><li><b>Ask</b>The analytics agent supplies live sales data</li><li><b>Verify</b>A second model call checks the figures</li><li><b>Deliver</b>A cited answer with charts, or a PDF or slide deck</li></ol></div>
+</div></details>
+</article>
+
+<article class="tile" id="orchestrator">
+<div class="about"><h3>Copilot orchestrator</h3><p class="kind">Multi-agent prototype for Microsoft 365</p>
+<p class="what">This custom agent for Microsoft 365 Copilot decides who should answer: the analytics agent for business questions, a general assistant for everything else. The user stays in one conversation.</p>
+<p class="part"><b>My part:</b> Designed and built all of it on my own, including the three-agent handoff and the connection to the analytics agent over the open A2A protocol.</p>
+<p class="tech">Python, Microsoft Agent Framework, A2A, Azure OpenAI</p></div>
+<figure class="stage"><div class="m route" role="img" aria-label="Mock routing diagram. The orchestrator hands a sales question to the analytics agent over A2A, not to the general assistant. A card then asks the user to check the selections.">
+<svg viewBox="0 -66 320 292"><rect x="36" y="-62" width="248" height="38" rx="12" fill="var(--accent)"/><text x="160" y="-38" text-anchor="middle" style="fill:var(--on-accent)">How did Brand A do last month?</text><path d="M160 -24V6" stroke="var(--accent)" stroke-width="2.5"/><path d="M160 62V100C160 134 238 118 238 158" fill="none" stroke="var(--second)" stroke-width="1.5" stroke-dasharray="4 5"/><path d="M160 62V100C160 134 76 118 76 158" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+<g fill="var(--win)" stroke="var(--line)"><rect x="80" y="6" width="160" height="58" rx="14"/><rect x="170" y="158" width="148" height="62" rx="14"/></g><rect x="2" y="158" width="148" height="62" rx="14" fill="var(--win-2)" stroke="var(--accent)" stroke-width="1.5"/>
+<g text-anchor="middle"><text x="160" y="31">Orchestrator</text><text class="sub" x="160" y="50">Sales question</text><text x="76" y="185">Analytics agent</text><text class="sub" x="76" y="204">Has the conversation</text><text x="244" y="185">General assistant</text><text class="sub" x="244" y="204">Not needed</text></g>
+<rect x="64" y="103" width="50" height="26" rx="8" fill="var(--accent)"/><text x="89" y="121" text-anchor="middle" style="fill:var(--on-accent);font-weight:600">A2A</text></svg>
+<div class="win pad"><b>Check these selections</b><div class="kv"><span class="s">Brand</span><span class="row"><span class="chip">Brand A</span></span><span class="s">Market</span><span class="row"><span class="chip">Region 1</span></span><span class="s">Dates</span><span class="row"><span class="chip">Last month</span></span></div><span class="row"><span class="b on">Looks right</span><span class="b">Edit</span></span></div>
+</div><figcaption>Illustrative data</figcaption></figure>
+<details><summary>What I did and how it works<span class="vh">: Copilot orchestrator</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="more">
+<div><h4>What I did</h4><ul class="did"><li>Designed the three-agent handoff, so follow-up questions stay with the right specialist.</li><li>Connected the orchestrator to the analytics agent over the open A2A protocol, with bearer tokens that refresh themselves.</li><li>Turned the agent's confirmation step into an Adaptive Card.</li><li>Wrote tests for routing text, tokens, roles and message format.</li></ul></div>
+<div><h4>The hard part</h4><p>The orchestrator and the analytics agent run on different frameworks. A2A lets them work together without sharing code, even when one has to pause for the user. The prototype runs today in the Microsoft 365 Agents Playground.</p><h4 style="margin-top:26px">Built with</h4><p>Python, Microsoft Agent Framework, Microsoft 365 Agents SDK, A2A, Azure OpenAI, Adaptive Cards</p></div>
+<div class="how"><h4>How it works</h4><ol class="flow"><li><b>Ask</b>A message arrives from Microsoft 365</li><li><b>Route</b>An orchestrator agent picks a specialist</li><li><b>Hand off</b>To the analytics agent over A2A, or to the general assistant</li><li><b>Confirm</b>An Adaptive Card checks the selections</li><li><b>Reply</b>The answer returns to the same chat</li></ol></div>
+</div></details>
+</article>
+</div>
+
+<div class="col">
+<article class="tile" id="bot">
+<div class="about"><h3>Multi-channel bot</h3><p class="kind">Workplace chat assistant <span class="live">Live</span></p>
+<p class="what">People shouldn't have to open an analytics tool to ask a quick question. This bot brings retail answers to Teams, Slack, Zoom, Google Chat, SMS, email and web chat, in the format that suits each one.</p>
+<p class="win-line"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg><span>Time to first message cut from over 15 seconds to <b>2 seconds</b></span></p>
+<p class="part"><b>My part:</b> One of the main developers on the team that rebuilt the bot in Bot Framework code to make it faster. Also worked on the Google Chat integration.</p>
+<p class="tech">Python, Microsoft Bot Framework, Redis, Twilio</p></div>
+<figure class="stage"><div class="m chan" role="img" aria-label="Mock of one answer shown three ways: as an email, as a Google Chat card with buttons, and as a text message.">
+<div class="win mail"><div class="t">Email<span class="r">Re: Brand A</span></div><div class="pad" style="padding-bottom:36px">Hello,<br>Brand A sales in Region 1 were up 4% on the month before. The chart is attached.</div></div>
+<div class="win gc"><div class="t">Google Chat</div><div class="pad" style="padding-bottom:40px"><b>Brand A, Region 1</b><br><span class="s">Up 4% on the month before</span><div class="bars"><i style="height:62%"></i><i style="height:70%"></i><i style="height:66%"></i><i style="height:78%"></i><i style="height:84%"></i><i style="height:87.4%"></i></div><span class="row" style="margin-top:12px"><span class="b on">By product</span><span class="b">Change dates</span></span></div></div>
+<div class="win sms"><div class="t">SMS</div><div class="pad">Brand A, Region 1: up 4% on the month before.</div></div>
+<p class="chs"><span>Teams</span><span>Slack</span><span>Zoom</span><b>Google Chat</b><b>SMS</b><b>Email</b><span>Web chat</span></p>
+</div><figcaption>Illustrative data</figcaption></figure>
+<details><summary>What I did and how it works<span class="vh">: Multi-channel bot</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="more">
+<div><h4>What I did</h4><ul class="did"><li>Rebuilt the whole flow with the team as Bot Framework code, covering sign-in, error handling and shared memory.</li><li>Worked on the Google Chat integration, including buttons, group chats and account linking.</li><li>Moved live conversation state to Redis and added retries to database connections.</li><li>Made waiting feel shorter with faster polling and typing indicators that start and stop when they should.</li></ul></div>
+<div><h4>The hard part</h4><p>To make replies faster, the team rewrote the entire flow in code with Bot Framework. Every channel also has its own rules for identity, buttons, images and timing. The bot keeps one shared conversation flow and adapts only where it meets each channel.</p><h4 style="margin-top:26px">Built with</h4><p>Python, Microsoft Bot Framework, aiohttp, Azure Blob Storage, Application Insights, PostgreSQL, Redis, Twilio, Google Chat and Zoom APIs</p></div>
+<div class="how"><h4>How it works</h4><ol class="flow"><li><b>Message</b>Arrives from any of seven channels</li><li><b>Sign in</b>A one-time code links the chat to an account</li><li><b>Understand</b>A language model finds the intent and the details</li><li><b>Report</b>The analytics platform runs the query</li><li><b>Reply</b>As a card, an email or a text with an image</li></ol></div>
+</div></details>
+</article>
+
+<article class="tile" id="config">
+<div class="about"><h3>Config service</h3><p class="kind">Access and data settings for the assistants <span class="live">Live</span></p>
+<p class="what">Administrators decide here who gets access, which data each client sees, and how business terms map to measures, products and markets.</p>
+<p class="part"><b>My part:</b> Added two features to a team project: access controls for the bot, connected tools (MCP) and other agents (A2A), and sign-ins that end when a user is removed or loses access.</p>
+<p class="tech">Python, FastAPI, SQLAlchemy, PostgreSQL</p></div>
+<figure class="stage"><div class="win m pad" role="img" aria-label="Mock admin panel. Three users with switches for bot, MCP and A2A access, and two everyday terms mapped to data.">
+<div class="adm"><span>Access</span><span>Bot</span><span>MCP</span><span>A2A</span>
+<b>User 1</b><span><i class="sw on"></i></span><span><i class="sw on"></i></span><span><i class="sw on"></i></span>
+<b>User 2</b><span><i class="sw on"></i></span><span><i class="sw"></i></span><span><i class="sw"></i></span>
+<span style="display:block"><b>User 3</b><br><span class="s">Removed, sessions ended</span></span><span><i class="sw"></i></span><span><i class="sw"></i></span><span><i class="sw"></i></span></div>
+<div class="maps"><span>"sales"</span><svg class="i acc" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg><span class="chip">Measure 1</span><span>"up north"</span><svg class="i acc" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg><span class="chip">Region 1</span></div>
+</div><figcaption>Illustrative data</figcaption></figure>
+<details><summary>What I did and how it works<span class="vh">: Config service</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="more">
+<div><h4>What I did</h4><ul class="did"><li>Added access controls for the bot, MCP and A2A, across the interface, the API and the database.</li><li>Made sure that when a user is removed or loses access, their sign-ins end and their saved defaults are cleared.</li><li>Kept user defaults in step between the bot, the agent and the web app.</li><li>Added database migrations and a session cleanup job, and worked on Google Chat set-up.</li></ul></div>
+<div><h4>The hard part</h4><p>A permission change has to take effect everywhere. Removing a user here also clears their cached tokens and sessions in the connected services.</p><h4 style="margin-top:26px">Built with</h4><p>Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL, Redis, APScheduler, Microsoft Entra sign-in (MSAL)</p></div>
+<div class="how"><h4>How it works</h4><ol class="flow"><li><b>Set up</b>Add clients, users and roles</li><li><b>Map</b>Link everyday terms to data</li><li><b>Grant</b>Choose bot, MCP or A2A access</li><li><b>Sync</b>Push changes to the bot and the agent</li><li><b>Maintain</b>Scheduled jobs clear old sessions</li></ol></div>
+</div></details>
+</article>
+</div>
+</div>
+</div></section>
+
+<section id="certs" style="padding-top:24px"><div class="wrap">
+<div class="head"><h2>Seven certifications from Anthropic and Microsoft</h2><p>Each one links to its verification page.</p></div>
+<div class="certs">
+<div class="cert"><h3>Anthropic</h3><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg><a href="https://www.credly.com/badges/f589455c-a3fb-4131-8787-7748fd9222ab/public_url" target="_blank" rel="noopener">Claude Certified Architect, Professional<span class="vh"> (opens in a new tab)</span></a><svg class="i go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg><a href="https://www.credly.com/badges/9867a379-0e55-4bd4-9a87-50f5a2af9536/public_url" target="_blank" rel="noopener">Claude Certified Architect, Foundations<span class="vh"> (opens in a new tab)</span></a><svg class="i go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg><a href="https://www.credly.com/badges/ef85a283-2d68-4e90-a75c-180e767a0d92/public_url" target="_blank" rel="noopener">Claude Certified Developer, Professional<span class="vh"> (opens in a new tab)</span></a><svg class="i go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg><a href="https://www.credly.com/badges/cce4efe1-a633-464f-93b8-b8ddddea9da4/public_url" target="_blank" rel="noopener">Claude Certified Developer, Foundations<span class="vh"> (opens in a new tab)</span></a><svg class="i go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg><a href="https://www.credly.com/badges/241069d8-1df9-4070-8b41-eff8b7e30ce1/public_url" target="_blank" rel="noopener">Claude Certified Associate, Foundations<span class="vh"> (opens in a new tab)</span></a><svg class="i go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></li></ul></div>
+<div class="cert"><h3>Microsoft</h3><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg><a href="https://learn.microsoft.com/api/credentials/share/en-us/LitikaGopinathan-8857/B19BBAEE680C5815?sharingId=1C872892D4A7FFD8" target="_blank" rel="noopener">Azure AI Apps and Agents Developer Associate<span>Exam AI-103</span><span class="vh"> (opens in a new tab)</span></a><svg class="i go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg><a href="https://learn.microsoft.com/api/credentials/share/en-us/LitikaGopinathan-8857/C5F5B8E94BB1C376?sharingId=1C872892D4A7FFD8" target="_blank" rel="noopener">Machine Learning Operations Engineer Associate<span>Exam AI-300</span><span class="vh"> (opens in a new tab)</span></a><svg class="i go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></li></ul></div>
+</div></div></section>
+
+<section id="earlier" style="padding-top:24px"><div class="wrap">
+<div class="head"><h2>Earlier and personal projects</h2><p>Source code for all three is on GitHub.</p></div>
+<ul class="list">
+<li><a href="https://github.com/Litika-Gopinathan/AniRAG" target="_blank" rel="noopener"><strong>AniRAG</strong><span>A chatbot that answers anime questions from fan wiki articles. It turns wiki exports into searchable chunks, and picks a prompting style to suit each question. Python, LangChain, FAISS.</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="vh"> (opens in a new tab)</span></a></li>
+<li><a href="https://github.com/Litika-Gopinathan/Team-A13-DETECTING-CROP-PATHOGENS-WITH-CONVOLUTIONAL-NEURAL-NETWORKS" target="_blank" rel="noopener"><strong>Crop pathogen detection</strong><span>A team project that uses convolutional neural networks to detect crop pathogens. The repository includes the source, the report and a demo video.</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="vh"> (opens in a new tab)</span></a></li>
+<li><a href="https://github.com/Litika-Gopinathan/Automated-Email-Response-and-Email-Segregation" target="_blank" rel="noopener"><strong>Email automation</strong><span>UiPath workflows for Outlook that reply to routine emails based on the subject line, and file the rest by sender and attachment.</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="vh"> (opens in a new tab)</span></a></li>
+</ul></div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<h2>Let's talk</h2>
+<p>If you're building agents, or connecting them to systems people already use, I'd like to hear about it. Email me at <b>litikagopinathan@gmail.com</b> or send a message on LinkedIn.</p>
+<div class="btns"><a class="btn main" href="mailto:litikagopinathan@gmail.com">Drop me an email</a><a class="btn" href="https://www.linkedin.com/in/litikagopinathan" target="_blank" rel="noopener">Message me on LinkedIn<span class="vh"> (opens in a new tab)</span></a><a class="btn" href="https://github.com/Litika-Gopinathan" target="_blank" rel="noopener">See my GitHub<span class="vh"> (opens in a new tab)</span></a></div>
+</div></footer>
+
+<script>
+{
+const root=document.documentElement,btn=document.getElementById('theme'),meta=document.querySelector('meta[name=theme-color]');
+const sync=()=>{const dark=root.dataset.mode!=='light';btn.setAttribute('aria-checked',dark);meta.content=dark?'#07161b':'#f6fafa'};
+btn.addEventListener('click',()=>{
+root.dataset.mode=root.dataset.mode==='light'?'dark':'light';sync();
+try{localStorage.setItem('theme',root.dataset.mode)}catch{}
+});
+sync();
+
+// Motion: each effect plays once. Text is never hidden, only nudged into place.
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&Element.prototype.animate&&'IntersectionObserver' in window){
+const all=(s,r=document)=>[...r.querySelectorAll(s)],ease='cubic-bezier(.2,.7,.2,1)',waiting=new Map();
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;waiting.get(e.target).forEach(a=>a.play());waiting.delete(e.target);seen.unobserve(e.target)}),{threshold:.01,rootMargin:'0px 0px -8% 0px'});
+const once=(el,frames,duration,delay=0,when=el)=>{
+const a=el.animate(frames,{duration,delay,easing:ease,fill:'backwards'});
+if(!when)return;
+a.pause();if(!waiting.has(when)){waiting.set(when,[]);seen.observe(when)}waiting.get(when).push(a)};
+const rise=(px=18)=>({translate:[`0 ${px}px`,'0 0']});
+addEventListener('beforeprint',()=>document.getAnimations().forEach(a=>{try{a.finish()}catch{}}));
+
+// Hero: the layers settle, then the light comes on from top to bottom
+all('.layer').reverse().forEach((g,i)=>once(g,{translate:[`0 ${-16+i*16}px`,'0 0']},900,0,null));
+all('.stack svg>rect[fill="url(#bw)"],.stack svg>path[d^="M240"],.stack g[mask]>*').forEach(b=>{
+const step=b.closest('[mask]')?0:b.matches('[y="90"],[d^="M240 90"]')?1:2;
+b.style.transformBox='fill-box';b.style.transformOrigin='50% 0';
+once(b,{scale:['1 0','1 1']},380,250+step*260,null)});
+// Work and lists
+all('.tile,.cert').forEach(t=>once(t,rise(22),650));
+all('.list li').forEach((l,i)=>once(l,rise(12),500,i*50));
+// Mock screens
+all('.chart .a,.chart .bb').forEach(p=>{p.setAttribute('pathLength',1);once(p,{strokeDasharray:['0 1','1 0']},1100,200,p.closest('.chart'))});
+all('.res .chart rect').forEach((r,i)=>{r.style.transformBox='fill-box';r.style.transformOrigin='0 50%';once(r,{scale:['0 1','1 1']},700,150+i*110,r.closest('.chart'))});
+all('.bars i').forEach((b,i)=>{b.style.transformOrigin='50% 100%';once(b,{scale:['1 0','1 1']},550,120+i*60,b.parentElement)});
+all('.chan .win').forEach((w,i)=>once(w,rise(14),600,i*110,w.parentElement));
+all('.route .win').forEach(w=>once(w,rise(14),600,180));
+// Opening a project's details
+all('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)once(d.querySelector('.more'),rise(-8),260,0,null)}));
+}
+}
+</script>
+</body>
+</html>
